@@ -1,0 +1,9 @@
+# venv
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# runtime config written by tests
+/tmp/

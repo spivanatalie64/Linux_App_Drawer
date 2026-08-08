@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=App Drawer
+Name[de]=App-Drawer
+GenericName=Android-style app drawer
+Comment=Android-style application drawer with grouping
+Exec=@ROOT@/run.sh
+Icon=system-run
+Terminal=false
+Categories=Utility;System;DesktopSettings;
+Keywords=launcher;drawer;apps;menu;android;groups;folders;
+StartupNotify=true
